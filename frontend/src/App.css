@@ -1,0 +1,156 @@
+/* Base layout */
+:root {
+  color-scheme: dark;
+  color: rgba(255,255,255,0.92);
+  background: #111418;
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, Apple Color Emoji, Segoe UI Emoji, Noto Color Emoji;
+  line-height: 1.5;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  min-height: 100vh;
+}
+
+.container {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+}
+
+.app-header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: linear-gradient(180deg, rgba(17,20,24,.98), rgba(17,20,24,.85));
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid #1f2530;
+  margin: -2rem -1rem 1.25rem -1rem;
+  padding: 0.75rem 1rem;
+}
+
+.nav-title {
+  font-weight: 700;
+  font-size: 1.25rem;
+}
+
+.row-between { display: flex; justify-content: space-between; align-items: center; }
+.row-center { display: flex; align-items: center; }
+.row-wrap { display: flex; flex-wrap: wrap; align-items: center; }
+
+/* Cards */
+.card {
+  background: #151923;
+  border: 1px solid #232b3a;
+  border-radius: 12px;
+  padding: 1rem;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.25);
+}
+
+.section-title {
+  margin: 0 0 .75rem 0;
+  font-size: 1.05rem;
+  font-weight: 700;
+}
+
+/* Form */
+.form-grid {
+  display: grid;
+  gap: .75rem;
+}
+
+.input, .textarea, .date {
+  width: 100%;
+  padding: .65rem .75rem;
+  border-radius: 10px;
+  border: 1px solid #2b3446;
+  background: #0f131a;
+  color: #e8ecf5;
+  outline: none;
+}
+
+.input:focus, .textarea:focus, .date:focus {
+  border-color: #6e9bff;
+  box-shadow: 0 0 0 3px rgba(110,155,255,.2);
+}
+
+.textarea { resize: vertical; }
+
+/* Buttons */
+.btn {
+  border-radius: 10px;
+  border: 1px solid #2b3446;
+  background: #10141c;
+  color: #e8ecf5;
+  padding: .5rem .9rem;
+  cursor: pointer;
+  transition: transform .06s ease, border-color .2s ease, background .2s ease;
+}
+.btn:hover { border-color: #6e9bff; }
+.btn:active { transform: translateY(1px); }
+
+.btn-inline { font-size: .95rem; }
+.btn-danger { border-color: #5b1c1c; background: #1a1010; }
+.btn-danger:hover { border-color: #f47b7b; }
+
+/* Badges/Tags/Chips */
+.badge-date {
+  font-size: .8rem;
+  color: #b7c1d9;
+  background: #0b0f15;
+  border: 1px solid #243048;
+  padding: .2rem .5rem;
+  border-radius: 999px;
+}
+
+.tag {
+  font-size: .8rem;
+  color: #d6e2ff;
+  background: #142038;
+  border: 1px solid #2a3a66;
+  padding: .15rem .5rem;
+  border-radius: 999px;
+}
+
+.chip-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .5rem;
+  margin: 0 0 1rem 0;
+}
+
+.chip {
+  appearance: none;
+  border: 1px solid #273148;
+  background: #0f141d;
+  color: #dbe6ff;
+  padding: .35rem .6rem;
+  border-radius: 999px;
+  font-size: .9rem;
+  cursor: pointer;
+}
+.chip:hover { border-color: #6e9bff; }
+.chip-active {
+  background: #1b2a4a;
+  border-color: #6e9bff;
+}
+.chip-count {
+  margin-left: .4rem;
+  font-size: .75rem;
+  color: #b8c6e6;
+}
+
+/* Helpers */
+.muted { color: #a8b2c8; }
+
+/* Ensure chips have internal spacing */
+.chip {
+  display: inline-flex;
+  align-items: center;
+  gap: .35rem; /* spacing between label and count */
+}
+
+.tag { margin-left: .5rem; }
+
